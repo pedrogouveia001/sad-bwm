@@ -1,14 +1,14 @@
-# Nexus BWM — Best Worst Method
+# SAD BWM — Best Worst Method
 
-Este repositório é o módulo independente do ecossistema **NEXUS MCDM**, configurado para operar exclusivamente com o método **BWM (Best Worst Method)**.
+Este repositório é o módulo independente do ecossistema **SAD MCDM**, configurado para operar exclusivamente com o método **BWM (Best Worst Method)**.
 
 ---
 
 ## 🎨 Identidade Visual e Branding
-- **Nome Oficial:** Nexus BWM
+- **Nome Oficial:** SAD BWM
 - **Cores Oficiais:** Coral (`#F43F5E`) e Slate (`#64748B`)
 - **Conceito Visual:** Dois vetores direcionais apontando para polos opostos (Melhor e Pior critério).
-- **Copyright:** Direitos Reservados © 2026 NEXUS-MCDM. Todos os direitos reservados.
+- **Copyright:** Direitos Reservados © 2026 SAD-MCDM. Todos os direitos reservados.
 
 ---
 
